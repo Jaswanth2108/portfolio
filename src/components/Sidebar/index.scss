@@ -1,0 +1,180 @@
+.nav-bar {
+  background: #ffffff; /* White side panel background */
+  border-right: 1px solid rgba(0, 0, 0, 0.07);
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.02);
+  width: 70px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  z-index: 3;
+  min-height: 500px;
+  opacity: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  box-sizing: border-box;
+
+  .logo-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    width: 100%;
+  }
+
+  .logo-badge-sidebar {
+    font-size: 26px;
+    font-weight: 800;
+    color: #107170; /* Dark teal accent for high contrast */
+    border: 2px solid #107170;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    box-shadow: 0 0 8px rgba(16, 113, 112, 0.15);
+    transition: all 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .logo-link:hover .logo-badge-sidebar {
+    background-color: #107170;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(16, 113, 112, 0.3);
+    transform: rotate(5deg) scale(1.05);
+  }
+
+  .logo-subtitle-sidebar {
+    font-size: 9px;
+    color: #181818; /* Dark subtitle readable on white background */
+    margin-top: 5px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: lowercase;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    align-items: center;
+
+    a {
+      font-size: 20px;
+      color: #333333; /* Dark menu links readable on white */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 48px;
+      position: relative;
+      text-decoration: none;
+      transition: all 0.3s ease-out;
+
+      svg {
+        transition: all 0.3s ease-out;
+      }
+
+      &:hover {
+        svg {
+          opacity: 0;
+        }
+
+        &:after {
+          opacity: 1;
+        }
+      }
+
+      &:after {
+        content: '';
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 9px;
+        letter-spacing: 1px;
+        position: absolute;
+        display: block;
+        width: 100%;
+        text-align: center;
+        opacity: 0;
+        color: #107170; /* Readable text hover label */
+        transition: all 0.3s ease-out;
+      }
+
+      &:first-child {
+        &::after {
+          content: 'HOME';
+        }
+      }
+    }
+
+    a.about-link {
+      &::after {
+        content: 'ABOUT';
+      }
+    }
+
+    a.blogs-link {
+      &::after {
+        content: 'WORK';
+      }
+    }
+
+    a.contact-link {
+      &::after {
+        content: 'MAIL';
+      }
+    }
+
+    a.active {
+      svg {
+        color: #107170; /* Active link icon color */
+        filter: drop-shadow(0 0 3px rgba(16, 113, 112, 0.25));
+      }
+    }
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+    margin: 0;
+    align-items: center;
+
+    li {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      
+      a {
+        padding: 5px 0;
+        display: block;
+        font-size: 16px;
+        color: #333333; /* Dark social links */
+        transition: all 0.3s ease;
+
+        svg {
+          transition: all 0.3s ease;
+        }
+
+        &:hover {
+          color: #107170;
+          transform: translateY(-2px);
+          
+          svg, path {
+            color: #107170;
+            stroke: #107170;
+          }
+        }
+      }
+    }
+  }
+}

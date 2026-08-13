@@ -1,0 +1,57 @@
+.logo-container-3d {
+  z-index: 1;
+  width: 36rem; /* Enlarge logo to match the size in the Chaitanya reference site */
+  height: 36rem;
+  position: absolute;
+  top: 50%;
+  right: 4%; /* Push closer to the right margin */
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* 3D rendering context definitions */
+  perspective: 1500px;
+  transform-style: preserve-3d;
+  transform: translateY(-50%);
+  
+  transition: opacity 1s ease-in-out;
+}
+
+.logo-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  
+  svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+.back-layer {
+  /* Positioned at Z = 0 */
+  transform: translate3d(0, 0, 0);
+  filter: drop-shadow(0 0 15px rgba(8, 253, 216, 0.45));
+}
+
+.front-layer {
+  /* Volumetric thickness matching Chaitanya's reference */
+  transform: translate3d(32px, -32px, 65px);
+  filter: drop-shadow(0 25px 40px rgba(0, 0, 0, 0.65));
+}
+
+/* Hide the logo container on mobile screens */
+@media (max-width: 768px) {
+  .logo-container-3d {
+    display: none !important;
+  }
+}
