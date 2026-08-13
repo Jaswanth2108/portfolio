@@ -1,16 +1,68 @@
-# React + Vite
+# Pittala Jaswanth Kumar - Portfolio & Resume
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Portfolio Live Banner](https://pj21-portfolio.vercel.app/)
 
-Currently, two official plugins are available:
+Welcome to my personal developer portfolio website! Built with modern web technologies, React 19, Vite, and custom CSS/Sass animations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+- **Live Site**: [https://pj21-portfolio.vercel.app/](https://pj21-portfolio.vercel.app/)
+- **GitHub Repository**: [https://github.com/Jaswanth2108/portfolio](https://github.com/Jaswanth2108/portfolio)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Interactive Landing Page**: Animated letters greeting, particle network background constellation, and a giant 3D static "J" logo.
+- **About Me & Skills**: Complete education background, professional history at **Volksskatt Infotech Private Limited** (Python Developer), and an interactive 3D TagCloud skills sphere.
+- **Projects & Work**: 3D isometric scrolling columns showcasing deep learning/CNN modules with expandable article modal overlays.
+- **Contact Form**: Integrated with EmailJS for live email delivery directly to inbox, plus Bobbili location map.
+- **Responsive Layout**: Clean white side panel navigation with responsive mobile vertical stacking.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: React 19, React Router DOM (HashRouter)
+- **Build Tool**: Vite 8
+- **Styling**: Sass / SCSS, CSS Modules, Animate.css, Loaders.css
+- **Icons & Graphics**: FontAwesome, Leaflet Maplibre GL, Custom SVG vectors
+- **Email Service**: EmailJS
+- **Hosting**: Vercel
+
+---
+
+## 💻 Local Development Setup
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Jaswanth2108/portfolio.git
+   cd portfolio
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Configure Environment Variables**:
+   Copy `.env.example` to `.env` and fill in your EmailJS credentials:
+   ```env
+   VITE_EMAILJS_SERVICE_ID=your_service_id
+   VITE_EMAILJS_TEMPLATE_ID=your_template_id
+   VITE_EMAILJS_PUBLIC_KEY=your_public_key
+   ```
+
+4. **Start Development Server**:
+   ```bash
+   npm run dev
+   ```
+
+5. **Build for Production**:
+   ```bash
+   npm run build
+   ```
+
+---
+
+© 2026 Pittala Jaswanth Kumar. All Rights Reserved.
