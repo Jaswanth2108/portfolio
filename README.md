@@ -1,13 +1,18 @@
 # Pittala Jaswanth Kumar - Portfolio & Resume
 
-![Portfolio Live Banner](https://pj21-portfolio.vercel.app/)
+[![Live Website](https://img.shields.io/badge/Live_Demo-pj21--portfolio.vercel.app-00f2fe?style=for-the-badge&logo=vercel&logoColor=white)](https://pj21-portfolio.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Jaswanth2108%2Fportfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jaswanth2108/portfolio)
+
+> 🌐 **Live Portfolio Website**: [https://pj21-portfolio.vercel.app/](https://pj21-portfolio.vercel.app/)
 
 Welcome to my personal developer portfolio website! Built with modern web technologies, React 19, Vite, and custom CSS/Sass animations.
 
+---
+
 ## 🚀 Live Demo
 
-- **Live Site**: [https://pj21-portfolio.vercel.app/](https://pj21-portfolio.vercel.app/)
-- **GitHub Repository**: [https://github.com/Jaswanth2108/portfolio](https://github.com/Jaswanth2108/portfolio)
+- 🔗 **Website**: [https://pj21-portfolio.vercel.app/](https://pj21-portfolio.vercel.app/)
+- 💻 **Source Code**: [https://github.com/Jaswanth2108/portfolio](https://github.com/Jaswanth2108/portfolio)
 
 ---
 
