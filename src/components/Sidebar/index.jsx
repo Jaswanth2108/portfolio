@@ -9,6 +9,7 @@ import {
 } from '@fortawesome/free-solid-svg-icons'
 import {
   faLinkedin,
+  faGithub,
 } from '@fortawesome/free-brands-svg-icons'
 
 const Sidebar = () => (
@@ -49,6 +50,15 @@ const Sidebar = () => (
     </nav>
     
     <ul>
+      <li>
+        <a
+          target="_blank"
+          rel="noreferrer"
+          href="https://github.com/Jaswanth2108"
+        >
+          <FontAwesomeIcon icon={faGithub} color="#4d4d4e" />
+        </a>
+      </li>
       <li>
         <a
           target="_blank"
