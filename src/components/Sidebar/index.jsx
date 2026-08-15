@@ -54,9 +54,10 @@ const Sidebar = () => (
         <a
           target="_blank"
           rel="noreferrer"
+          className="github-link"
           href="https://github.com/Jaswanth2108"
         >
-          <FontAwesomeIcon icon={faGithub} color="#4d4d4e" />
+          <FontAwesomeIcon icon={faGithub} color="#000000" />
         </a>
       </li>
       <li>

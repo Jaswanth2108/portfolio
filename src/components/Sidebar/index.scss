@@ -175,6 +175,25 @@
           }
         }
       }
+
+      a.github-link {
+        color: #000000 !important;
+
+        svg, path {
+          color: #000000 !important;
+          fill: #000000 !important;
+        }
+
+        &:hover {
+          color: #107170 !important;
+          transform: translateY(-2px);
+
+          svg, path {
+            color: #107170 !important;
+            fill: #107170 !important;
+          }
+        }
+      }
     }
   }
 }
